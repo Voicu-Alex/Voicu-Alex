@@ -20,7 +20,9 @@ Second-year Computer Science student at the Faculty of Mathematics and Computer 
 **What I did:** the Surfaces module (the React + TypeScript front end that renders the challenges) and the 3D assets, made in Blender.<br>
 **With:** [@vlaxcs](https://github.com/vlaxcs) and [@NovaCX23](https://github.com/NovaCX23)
 
-[**▶ Live demo**](https://boundarylab.vlaxcs.dev/) &nbsp;·&nbsp; <sub>source is private, so it is not in my repository list</sub>
+<a href="https://boundarylab.vlaxcs.dev/"><img src="assets/btn-demo.svg" alt="Live demo" height="46"></a>
+
+<sub>The source is private, so it is not in my repository list.</sub>
 
 ### 🛰️ Project Icarus &nbsp;·&nbsp; CASSINI Hackathon Romania 2026
 
@@ -28,7 +30,7 @@ Second-year Computer Science student at the Faculty of Mathematics and Computer 
 
 **What I did:** the tracking module. A particle filter turns sound directions into a drone's position and speed, a Monte Carlo forecast names the threatened site and the time left. Plus a flight simulator, 74 automated tests and the operator console.
 
-[**▶ Live demo**](https://icarusalert.com) &nbsp;·&nbsp; [Code](https://github.com/Voicu-Alex/Cassini-BackDoor)
+<a href="https://icarusalert.com"><img src="assets/btn-demo.svg" alt="Live demo" height="46"></a> <a href="https://github.com/Voicu-Alex/Cassini-BackDoor"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img src="assets/btn-code-dark.svg" alt="Code" height="46"></picture></a>
 
 ### 💸 Buzunar (Pocket) &nbsp;·&nbsp; Nexxt × Stripe Hackathon 2026
 
@@ -36,12 +38,21 @@ Second-year Computer Science student at the Faculty of Mathematics and Computer 
 
 **What I did:** the Next.js skeleton, the law catalogue and profile matching, the document-analysis page built on the Claude API, the landing page, and review of 20+ pull requests.
 
-[**▶ Live demo**](https://runtime-terror-stripe.vercel.app) &nbsp;·&nbsp; [Code](https://github.com/Voicu-Alex/runtime-terror-stripe)
+<a href="https://runtime-terror-stripe.vercel.app"><img src="assets/btn-demo.svg" alt="Live demo" height="46"></a> <a href="https://github.com/Voicu-Alex/runtime-terror-stripe"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img src="assets/btn-code-dark.svg" alt="Code" height="46"></picture></a>
 
-## 🎧 Built for fun
+## 🎓 Built at university
 
-- **[Rapify](https://github.com/Voicu-Alex/rapify)** ([demo](https://voicu-alex.github.io/rapify/auth.html)): a music streaming web app in vanilla JavaScript, with a real-time audio visualizer on the Web Audio API and Canvas.
-- **[file-disk-monitor](https://github.com/Voicu-Alex/file-disk-monitor)**: a Bash tool that compares two snapshots of a Linux system from raw terminal logs.
+### 🎧 Rapify
+
+> A music streaming web app in vanilla JavaScript, with a real-time audio visualizer on the Web Audio API and Canvas.
+
+<a href="https://voicu-alex.github.io/rapify/auth.html"><img src="assets/btn-demo.svg" alt="Live demo" height="46"></a> <a href="https://github.com/Voicu-Alex/rapify"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img src="assets/btn-code-dark.svg" alt="Code" height="46"></picture></a>
+
+### 🗂️ file-disk-monitor
+
+> A Bash tool that compares two snapshots of a Linux system from raw terminal logs.
+
+<a href="https://github.com/Voicu-Alex/file-disk-monitor"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-code-light.svg"><img src="assets/btn-code-dark.svg" alt="Code" height="46"></picture></a>
 
 ## 🧰 Toolbox
 
