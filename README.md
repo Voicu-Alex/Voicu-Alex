@@ -7,6 +7,8 @@
   <a href="https://www.linkedin.com/in/alexandru-voicu-25919b444/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin-dark.svg" alt="LinkedIn" height="52"></picture></a>
   &nbsp;
   <a href="https://boundarylab.vlaxcs.dev/"><img src="assets/btn-latest.svg" alt="Latest project: Boundary Lab" height="52"></a>
+  &nbsp;
+  <a href="https://alexandruvoicu.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-website-light.svg"><img src="assets/btn-website-dark.svg" alt="Website" height="52"></picture></a>
 </p>
 
 Second-year Computer Science student at the Faculty of Mathematics and Computer Science, University of Bucharest.
