@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" alt="Voicu Alexandru, second-year Computer Science student at the University of Bucharest. Hackathons: HackITall, Boundary Lab, 1st place; Nexxt × Stripe, Buzunar, 6th place; CASSINI Romania, Project Icarus." width="100%">
+  <img src="assets/banner-dark.svg" alt="Alexandru Voicu, second-year Computer Science student at the University of Bucharest. Hackathons: HackITall, Boundary Lab, 1st place; Nexxt × Stripe, Buzunar, 6th place; CASSINI Romania, Project Icarus." width="100%">
 </picture>
 
 <p align="center">
