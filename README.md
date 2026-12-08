@@ -4,9 +4,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alexandru-voicu-25919b444/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://boundarylab.vlaxcs.dev/"><img src="https://img.shields.io/badge/Latest-Boundary%20Lab-ff5d8f?style=flat-square" alt="Latest project: Boundary Lab"></a>
+  <a href="https://www.linkedin.com/in/alexandru-voicu-25919b444/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin-dark.svg" alt="LinkedIn" height="52"></picture></a>
+  &nbsp;
+  <a href="https://boundarylab.vlaxcs.dev/"><img src="assets/btn-latest.svg" alt="Latest project: Boundary Lab" height="52"></a>
 </p>
 
 Second-year Computer Science student at the Faculty of Mathematics and Computer Science, University of Bucharest.
