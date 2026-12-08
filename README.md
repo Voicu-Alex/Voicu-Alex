@@ -5,6 +5,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alexandru-voicu-25919b444/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  &nbsp;&nbsp;&nbsp;
   <a href="https://boundarylab.vlaxcs.dev/"><img src="https://img.shields.io/badge/Latest-Boundary%20Lab-ff5d8f?style=flat-square" alt="Latest project: Boundary Lab"></a>
 </p>
 
