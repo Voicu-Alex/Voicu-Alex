@@ -5,7 +5,7 @@
   <a href="https://boundarylab.vlaxcs.dev/"><img src="https://img.shields.io/badge/Latest-Boundary%20Lab-ff5d8f?style=flat-square" alt="Latest project: Boundary Lab"></a>
 </p>
 
-Second-year Computer Science student at the Faculty of Mathematics and Computer Science, University of Bucharest. Give me a weekend, a team and a deadline, and something working comes out the other end: three hackathons since October 2026, three live demos.
+Second-year Computer Science student at the Faculty of Mathematics and Computer Science, University of Bucharest.
 
 ## 🏆 Built at hackathons
 
