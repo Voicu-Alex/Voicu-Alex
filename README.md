@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alexandru-voicu-25919b444/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin-dark.svg" alt="LinkedIn" height="52"></picture></a>
+  <a href="https://www.linkedin.com/in/voicu-alexandru/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin-dark.svg" alt="LinkedIn" height="52"></picture></a>
   &nbsp;
   <a href="https://boundarylab.vlaxcs.dev/"><img src="assets/btn-latest.svg" alt="Latest project: Boundary Lab" height="52"></a>
   &nbsp;
